@@ -1,0 +1,11 @@
+media/
+.idea/
+.terraform.lock.hcl
+.terraform/
+*.tfstate*
+modules/old
+*.log
+sandbox-ca-chain.cer
+pods
+print_meraki_api_calls.py
+backend.tf
